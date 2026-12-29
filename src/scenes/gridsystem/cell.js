@@ -20,7 +20,6 @@ export class Cell {
         if(this.top) {
             ctx.beginPath();
             ctx.strokeStyle = this.color;
-            ctx.lineWidth = .5
             ctx.moveTo(this.x, this.y);
             ctx.lineTo(this.x + this.size, this.y);
             ctx.stroke();
@@ -30,7 +29,6 @@ export class Cell {
         if(this.right) {
             ctx.beginPath();
             ctx.strokeStyle = this.color;
-            ctx.lineWidth = .5
             ctx.moveTo(this.x + this.size, this.y);
             ctx.lineTo(this.x + this.size, this.y + this.size);
             ctx.stroke();
@@ -40,7 +38,6 @@ export class Cell {
         if(this.bottom) {
             ctx.beginPath();
             ctx.strokeStyle = this.color;
-            ctx.lineWidth = .5
             ctx.moveTo(this.x + this.size, this.y + this.size);
             ctx.lineTo(this.x, this.y + this.size);
             ctx.stroke();
@@ -50,7 +47,6 @@ export class Cell {
         if(this.left) {
             ctx.beginPath();
             ctx.strokeStyle = "#87898b";
-            ctx.lineWidth = .5
             ctx.moveTo(this.x, this.y + this.size);
             ctx.lineTo(this.x, this.y);
             ctx.stroke();
