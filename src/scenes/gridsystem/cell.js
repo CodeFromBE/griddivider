@@ -11,6 +11,7 @@ export class Cell {
         this.right = false
         this.bottom = false
         this.left = false
+        this.color = "#000"
     }
 
     draw(ctx) {
@@ -18,7 +19,7 @@ export class Cell {
     
         if(this.top) {
             ctx.beginPath();
-            ctx.strokeStyle = "#87898b";
+            ctx.strokeStyle = this.color;
             ctx.lineWidth = .5
             ctx.moveTo(this.x, this.y);
             ctx.lineTo(this.x + this.size, this.y);
@@ -28,7 +29,7 @@ export class Cell {
 
         if(this.right) {
             ctx.beginPath();
-            ctx.strokeStyle = "#87898b";
+            ctx.strokeStyle = this.color;
             ctx.lineWidth = .5
             ctx.moveTo(this.x + this.size, this.y);
             ctx.lineTo(this.x + this.size, this.y + this.size);
@@ -38,7 +39,7 @@ export class Cell {
 
         if(this.bottom) {
             ctx.beginPath();
-            ctx.strokeStyle = "#87898b";
+            ctx.strokeStyle = this.color;
             ctx.lineWidth = .5
             ctx.moveTo(this.x + this.size, this.y + this.size);
             ctx.lineTo(this.x, this.y + this.size);
