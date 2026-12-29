@@ -1,0 +1,21 @@
+export class Renderer{
+
+    constructor(canvas , scene){
+
+        this.canvas = canvas
+        this.ctx = this.canvas.getContext("2d")
+        this.scene = scene
+        this.update()
+    }
+
+    update(){
+
+        this.ctx.clearRect(0,0,this.canvas.width , this.canvas.height)
+
+        this.scene.update()
+        this.scene.draw(this.ctx)
+
+        requestAnimationFrame(() => this.update())
+
+    }
+}
