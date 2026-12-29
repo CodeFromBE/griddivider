@@ -13,7 +13,7 @@ export class Scene {
         this.keyboardcontroller = new keyboardController()
         this.resize()
         window.addEventListener("resize", () => this.resize())
-        this.gridsystem = new GridSystem(35, 35, 20)
+        this.gridsystem = new GridSystem(15, 15, 20)
         this.renderer = new Renderer(canvas, this)
 
 
